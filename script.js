@@ -1,5 +1,17 @@
 let cart = [];
 
+function saveCartToLocalStorage() {
+    localStorage.setItem("cart", JSON.stringify(cart));
+}
+
+function loadCartFromLocalStorage() {
+    const savedCart = localStorage.getItem("cart");
+    if (savedCart) {
+        cart = JSON.parse(savedCart);
+        renderCart();
+    }
+}
+
 const calculateTotal = () => {
   let total = 0;
   for (let i = 0; i < cart.length; i++) {
@@ -34,6 +46,7 @@ const renderCart = () => {
         const index = this.getAttribute("data-index"); 
         cart.splice(index, 1); 
         renderCart(); 
+        saveCartToLocalStorage();
       });
       
       li.appendChild(removeBtn);
@@ -48,7 +61,7 @@ const renderCart = () => {
 };
 
 window.onload = function() { 
-  
+  loadCartFromLocalStorage();
   const addButtons = document.querySelectorAll(".add-to-cart"); 
   
   for (let i = 0; i < addButtons.length; i++) {
@@ -64,6 +77,7 @@ window.onload = function() {
       cart.push(price);
       
       renderCart();
+      saveCartToLocalStorage();
     });
   }
 
@@ -72,6 +86,7 @@ window.onload = function() {
     clearBtn.addEventListener("click", function() {
       cart = [];
       renderCart();
+      saveCartToLocalStorage();
     });
   }
 
@@ -84,6 +99,7 @@ window.onload = function() {
         alert("Оплата прошла успешно!");
         cart = [];
         renderCart();
+        saveCartToLocalStorage();
       }
     });
   }
