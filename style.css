@@ -1,0 +1,80 @@
+body{
+    background-color: rgb(251, 225, 229);
+    font-family: 'Times New Roman', Times, serif;
+}
+
+nav ul li a {
+    color:rgb(189, 28, 109);
+    font-size: 30px;
+    font-weight: bold;
+    text-decoration: none; 
+}
+
+nav ul {
+    list-style-type: none;
+    background-color: rgb(249, 218, 222);
+    padding: 15px;
+
+}
+
+h2 {
+    color: black;
+    font-size: 18px;
+    font-weight: 400;
+    background-color: rgb(216, 240, 176);
+    border-radius: 10px; 
+    padding: 10px;
+    border-style: dotted;
+}
+
+h1 {
+    margin-left: 30px;
+}
+
+.shortDescription {
+    color: rgb(24, 36, 3);
+    font-size: 14px;
+    font-style: italic;
+    line-height: 16px;
+}
+.fullDescription {
+    color: rgb(234, 0, 144);       
+    font-size: 16px;                
+    font-weight: 400;                
+    line-height: 24px;                
+    text-align: left;      
+}
+
+.listic {
+    color:brown
+    font-weight: 600;
+    font-size: 18px;
+    background-color: rgb(239, 191, 191);
+    padding: 16px;
+    border-radius: 8px;
+    list-style-type: none;        
+}
+
+.listic li {
+    position: relative;
+    margin-left: 15px;
+    padding: 3px;
+    margin-bottom: 5px;
+}
+.listic li::before {
+    content: "";                 
+    position: absolute;
+    left: -25px;                 
+    top: 2px;
+    width: 30px;                 
+    height: 30px;                
+    background-image: url('Marker-no-bg-preview\ \(carve.photos\).png');
+    background-size: contain;     
+    background-repeat: no-repeat;
+}
+
+
+
+
+
+

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Каталог огурцов</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Каталог орурцов</a></li>
+      </ul>
+    </nav>
+
+    <hr />
+    <div>
+      <label for="categoryFilter">Фильтр по категориям</label>
+      <select id="categoryFilter">
+        <option value="all">Все</option>
+        <option value="classic">Классические</option>
+        <option value="cornichon">Корнишоны</option>
+      </select>
+    </div>
+
+    <h1>Каталог малосольных огурцов</h1>
+
+    <div class="product" data-price="250" data-category="classic">
+      <h2>Огурцы "Прошу к столу"</h2>
+      <img src="First_Ogyrez.png" alt="Классический огурчики" width="200" />
+
+      <p><a href="FistOgyrez.html">Подробнее о огурцах "Прошу к столу"</a></p>
+      <button class="add-to-cart">Добавить в корзину</button>
+    </div>
+
+    <hr />
+
+    <div class="product" data-price="300" data-category="cornichon">
+      <h2>Корнишон Бояринъ</h2>
+      <img src="Second.png" alt="Корнишон Бояринъ" width="200" />
+
+      <p><a href="SecondOgyrez.html">Подробнее о огурцах "Бояринъ"</a></p>
+      <button class="add-to-cart">Добавить в корзину</button>
+    </div>
+
+    <hr />
+
+    <div class="product" data-price="200" data-category="classic">
+      <h2>Огрцы Веселые</h2>
+      <img src="Last.png" alt="Огрцы Веселые" width="200" />
+
+      <p><a href="ThirdOgyrez.html">Подробнее о огурцах "Веселые"</a></p>
+      <button class="add-to-cart">Добавить в корзину</button>
+    </div>
+
+    <hr />
+
+    <h2>Корзина</h2>
+    <div id="cart">
+      <p>Корзина пуста</p>
+    </div>
+    <p id="cart-total">Итого: 0 руб.</p>
+    <button id="checkout-btn">Оплатить</button>
+    <button id="clear-cart-btn">Очистить корзину</button>
+
+    <hr />
+
+    <footer>
+      <p>&copy; 2026 Хрум-хрум. Все права защищены.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
